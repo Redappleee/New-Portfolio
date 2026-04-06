@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 38 30% 98%;
+  --ink: 222 35% 10%;
+  --muted: 218 16% 46%;
+  --accent: 158 72% 44%;
+  --accent-foreground: 222 35% 10%;
+  --border: 218 18% 82%;
+}
+
+.dark {
+  --surface: 226 28% 8%;
+  --ink: 0 0% 97%;
+  --muted: 223 13% 68%;
+  --accent: 160 78% 52%;
+  --accent-foreground: 0 0% 97%;
+  --border: 223 20% 28%;
+}
+
+* {
+  @apply border-border;
+}
+
+html,
+body {
+  @apply bg-surface text-ink antialiased;
+}
+
+body {
+  background-image: linear-gradient(to right, transparent 0%, hsl(var(--surface)) 50%, transparent 100%);
+  overflow-x: clip;
+}
+
+a {
+  @apply text-current no-underline;
+}
+
+p {
+  @apply leading-relaxed text-muted;
+}
+
+.section-shell {
+  @apply relative mx-auto w-full max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8;
+}
+
+.pill {
+  @apply inline-flex items-center rounded-full border border-border/60 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-muted;
+}
+
+.glass {
+  @apply rounded-2xl border border-white/10 bg-white/50 shadow-card backdrop-blur-xl dark:bg-white/[0.03];
+}
+
+.split-line {
+  display: inline-block;
+  overflow: hidden;
+}
+
+.cursor-dot {
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 80;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: hsl(var(--accent));
+  mix-blend-mode: difference;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-ring {
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 79;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  border: 1px solid hsl(var(--accent) / 0.5);
+  transform: translate(-50%, -50%);
+}
+
+.marquee-track {
+  width: max-content;
+  display: flex;
+  gap: 0.8rem;
+  animation: marquee 32s linear infinite;
+}
+
+@media (max-width: 768px) {
+  .cursor-dot,
+  .cursor-ring {
+    display: none;
+  }
+}
