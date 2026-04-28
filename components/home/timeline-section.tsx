@@ -16,7 +16,7 @@ export function TimelineSection() {
             <span className="absolute -left-[37px] top-1 h-3 w-3 rounded-full bg-accent" />
             <p className="mb-2 text-xs uppercase tracking-[0.16em] text-muted">{item.period}</p>
             <h3 className="font-display text-2xl">{item.title}</h3>
-            <p className="font-medium text-ink/80 dark:text-surface/80">{item.company}</p>
+            <p className="font-medium text-ink/80">{item.company}</p>
             <p className="mt-3 max-w-3xl">{item.description}</p>
           </div>
         ))}

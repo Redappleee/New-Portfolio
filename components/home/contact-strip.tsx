@@ -8,7 +8,7 @@ const contacts = [
     href: "mailto:raiyanzuberi5586@gmail.com"
   },
   { icon: Phone, label: "Phone", value: "+1 (555) 109-2046", href: "tel:+15551092046" },
-  { icon: MapPin, label: "Location", value: "San Francisco, CA", href: "https://maps.google.com" }
+  { icon: MapPin, label: "Location", value: "Lucknow, UP", href: "https://maps.google.com/?q=Lucknow,+Uttar+Pradesh,+India" }
 ];
 
 export function ContactStrip() {
@@ -28,7 +28,7 @@ export function ContactStrip() {
             </div>
             <div>
               <p className="text-xs uppercase tracking-[0.15em] text-muted">{item.label}</p>
-              <p className="font-medium text-ink dark:text-surface">{item.value}</p>
+              <p className="font-medium text-ink">{item.value}</p>
             </div>
           </a>
         ))}
