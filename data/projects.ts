@@ -34,9 +34,39 @@ export const projects: Project[] = [
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "JWT Authentication"],
     githubUrl: "https://github.com/Redappleee/RedxPMA",
     liveUrl: "https://redx-pma-netk.vercel.app/",
-    featured: false,
+    featured: true,
     year: "2026",
     gallery: ["/images/projects/PMA7.png", "/images/projects/PMA5.png"]
+  },
+  {
+    title: "Voicelens",
+    slug: "Voicelens",
+    summary: "A voice recognition and transcription app that helps users convert speech to text in real-time.",
+    description:
+      "Voicelens is a cutting-edge voice recognition app that provides accurate speech-to-text conversion in real-time. The app features a clean, intuitive interface with advanced noise cancellation and support for multiple languages. Built with modern web technologies, Voicelens ensures seamless performance across devices.",
+    category: "web",
+    coverImage: "/images/projects/AuditAI1.png",
+    tags: ["Next.js", "Supabase", "Express.js", "OpenAI API"],
+    githubUrl: "https://github.com/Redappleee/Audit-AI",
+    liveUrl: "https://audit-ai-pi-lemon.vercel.app/",
+    featured: false,
+    year: "2026",
+    gallery: ["/images/projects/AuditAI2.png", "/images/projects/AuditAI3.png"]
+  },
+  {
+    title: "AuditAI",
+    slug: "AuditAI",
+    summary: "An AI-powered audit and compliance platform that automates document analysis, risk assessment, compliance checks, and report generation to improve auditing efficiency and accuracy.",
+    description:
+      "Audit AI is an intelligent auditing and compliance management platform that leverages AI to analyze audit documents, identify risks and compliance gaps, generate automated reports, and provide actionable insights. The system streamlines the audit process, reduces manual effort, and enhances decision-making through a secure, user-friendly, and scalable web application.",
+    category: "web",
+    coverImage: "/images/projects/AuditAI1.png",
+    tags: ["Next.js", "Supabase", "Express.js", "OpenAI API"],
+    githubUrl: "https://github.com/Redappleee/Audit-AI",
+    liveUrl: "https://audit-ai-pi-lemon.vercel.app/",
+    featured: false,
+    year: "2026",
+    gallery: ["/images/projects/AuditAI2.png", "/images/projects/AuditAI3.png"]
   },
   {
     title: "The Baker's & Co.",
@@ -66,8 +96,8 @@ export const projects: Project[] = [
     tags: ["HTML", "CSS", "JavaScript", "PokeAPI"],
     githubUrl: "https://github.com/Redappleee/Pokedex",
     liveUrl: "https://redappleee.github.io/Pokedex/",
-    featured: true,
+    featured: false,
     year: "2024",
     gallery: ["/images/projects/Pokedex1.png", "/images/projects/Pokedex2.png"]
-  }
+  },
 ];

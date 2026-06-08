@@ -74,9 +74,9 @@ export function HeroSection() {
           </div>
 
           <div className="grid max-w-2xl gap-3 text-sm text-muted sm:grid-cols-3">
-            <div className="glass p-4">8+ years shipping products</div>
-            <div className="glass p-4">50+ delivered web experiences</div>
-            <div className="glass p-4">99 Lighthouse performance focus</div>
+            <div className="glass p-4">15+ Academic & Personal Projects</div>
+            <div className="glass p-4">Full-Stack & UI/UX Developer</div>
+            <div className="glass p-4">15+ Projects Designed & Developed</div>
           </div>
         </motion.div>
       </div>

@@ -50,16 +50,15 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Biography"
             title="Full-stack engineer with a product-first mindset"
-            description="I help teams ship expressive digital products with resilient architecture and measurable impact."
+            description="Computer Science & Engineering student with a passion for building modern, user-centric digital experiences. Skilled in full-stack web development, UI/UX design, and software engineering, with hands-on experience creating responsive websites, interactive applications, and AI-powered solutions."
           />
           <p>
-            Over the last decade, I have collaborated with startups and enterprise teams to transform product goals into
-            elegant user experiences. I care deeply about performance, accessibility, and the emotional quality of digital
-            interaction.
+            I enjoy transforming ideas into functional products by combining clean design principles with efficient, scalable code. 
+            My interests include web technologies, user experience design, artificial intelligence, and emerging software trends. 
+            I am constantly learning new technologies and applying them through real-world projects to improve my technical and problem-solving abilities.
           </p>
           <p>
-            My workflow combines design thinking, rapid prototyping, and production-grade engineering. I move comfortably
-            from Figma explorations to API design and deployment architecture.
+            My goal is to develop innovative solutions that create meaningful impact while continuously growing as a developer and designer.
           </p>
         </div>
 
@@ -96,12 +95,6 @@ export default function AboutPage() {
               <p className="mt-2">{item.description}</p>
             </article>
           ))}
-          <article className="glass p-5">
-            <p className="text-xs uppercase tracking-[0.16em] text-muted">2015 - 2019</p>
-            <h3 className="mt-2 font-display text-2xl">B.Sc. in Computer Science</h3>
-            <p className="font-medium">University of California</p>
-            <p className="mt-2">Focused on software engineering, interaction design, and distributed systems.</p>
-          </article>
         </div>
       </section>
 

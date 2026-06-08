@@ -2,41 +2,34 @@ import { Skill, TimelineItem, Service, Testimonial } from "@/types";
 
 export const skills: Skill[] = [
   { name: "Next.js / React", value: 95, category: "frontend" },
-  { name: "TypeScript", value: 92, category: "frontend" },
-  { name: "Tailwind / Motion", value: 94, category: "frontend" },
-  { name: "Node.js / APIs", value: 90, category: "backend" },
-  { name: "MongoDB / Mongoose", value: 86, category: "backend" },
-  { name: "System Design", value: 84, category: "backend" },
-  { name: "Product UX", value: 91, category: "uiux" },
+  { name: "TypeScript", value: 70, category: "frontend" },
+  { name: "Tailwind / Motion", value: 80, category: "frontend" },
+  { name: "Node.js / APIs", value: 95, category: "backend" },
+  { name: "MongoDB / Mongoose", value: 93, category: "backend" },
+  { name: "System Design", value: 80, category: "backend" },
+  { name: "Product UX", value: 98, category: "uiux" },
   { name: "Visual Direction", value: 88, category: "uiux" },
   { name: "Accessibility", value: 89, category: "uiux" },
-  { name: "Figma", value: 90, category: "tools" },
-  { name: "GSAP", value: 92, category: "tools" },
+  { name: "Figma", value: 95, category: "tools" },
+  { name: "GSAP", value: 90, category: "tools" },
   { name: "Framer Motion", value: 91, category: "tools" }
 ];
 
 export const timeline: TimelineItem[] = [
   {
-    period: "2023 - Present",
-    title: "Senior Frontend Engineer",
-    company: "Orbital Labs",
+    period: "2025 - Present",
+    title: "Bachelors in Computer Science & Engineering",
+    company: "Integral University",
     description:
-      "Leading interactive web experiences for enterprise clients and mentoring a cross-functional frontend team."
+      "Pursuing a Bachelor's degree in Computer Science & Engineering with a focus on software development, web technologies, data structures, algorithms, and modern computing practices."
   },
   {
-    period: "2021 - 2023",
-    title: "Full-Stack Developer",
-    company: "Northline Digital",
+    period: "2022 - 2025",
+    title: "Diploma in Computer Science & Engineering",
+    company: "Integral University",
     description:
-      "Built scalable dashboards and content systems with modern React and Node architecture."
+      "Developing foundations in computer science while building real-world projects in web development, UI/UX design."
   },
-  {
-    period: "2019 - 2021",
-    title: "UI Engineer",
-    company: "Freelance",
-    description:
-      "Partnered with startups to design and ship polished landing pages and SaaS products."
-  }
 ];
 
 export const services: Service[] = [
